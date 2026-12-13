@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
+# Third-party regulation texts: downloaded locally by scripts/download_sources.py, never committed
+data/raw/
+data/corpus/regs/
+evals/results/
+data/cache/

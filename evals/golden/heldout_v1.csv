@@ -1,0 +1,61 @@
+﻿id,dialect,gold,question,status,note
+h001,gulf,store/orders#1,ابي نسخة من الفاتوره حقت طلبي وين القاها؟,verified,agent-blind-v1
+h002,gulf,store/orders#5,طلبت قبل ساعتين وغلطت بالحي، اقدر اغير مكان التوصيل ولا خلاص؟,verified,agent-blind-v1
+h003,gulf,store/payments#3,كم اقدر اقسط على تمارا؟ سلتي فيها اغراض ب 4500,verified,agent-blind-v1
+h004,gulf,store/returns#1,اخذت جزمه من عندكم من عشر ايام وما عجبتني، للحين ألبسها؟ لا ما لبستها بالكرتون، ينفع ارجعها؟,verified,agent-blind-v1
+h005,gulf,store/returns#5,رجعت القطعه لكم من اسبوع ومتى بيرجع لي الrefund؟ دفعت بمدى,verified,agent-blind-v1
+h006,gulf,store/shipping#2,انا ساكن بأبها، الطلب كم يوم ياخذ لين يوصلني؟,verified,agent-blind-v1
+h007,gulf,store/shipping#6|store/shipping#2,صار لي اسبوعين انتظر الطلب وانا بالرياض!! اقدر الغيه وتردون فلوسي كامله مع التوصيل؟,verified,agent-blind-v1
+h008,gulf,store/orders#3,الفاتوره طالع فيها اسمي غلط، تقدرون تعدلونها؟,verified,agent-blind-v1
+h009,gulf,store/payments#1,تقبلون stc pay ولا بس بطاقات؟,verified,agent-blind-v1
+h010,gulf,store/payments#5,حاولت ادفع وطلع لي خطأ بالبطاقه، الطلب يروح علي ولا اقدر اعيد؟,verified,agent-blind-v1
+h011,gulf,store/returns#3,الثوب جاني ضيق، ابي مقاس اكبر بدون ما ادفع شي ممكن؟,verified,agent-blind-v1
+h012,gulf,store/returns#7,طلبت امس وغيرت رايي، اقدر الغي الاوردر وترجعون المبلغ كله؟ للحين ما انشحن,verified,agent-blind-v1
+h013,gulf,store/shipping#4,ابي ادفع كاش للمندوب، فيه زياده على السعر؟,verified,agent-blind-v1
+h014,gulf,store/orders#1,ايش الطريقه اطلع فاتوره ضريبيه لطلبي؟ ما وصلتني,verified,agent-blind-v1
+h015,gulf,store/orders#5,ودي اضيف قطعه ثانيه على طلبي اللي سويته الصبح، يمديني؟,verified,agent-blind-v1
+h016,gulf,store/payments#3,ابي اقسم المبلغ على 3 شهور بدون فوايد، وش الخيار عندكم؟,verified,agent-blind-v1
+h017,gulf,store/returns#1,اشتريت عطر هديه ولا فتحته، كم مده عندي ارجعه؟,verified,agent-blind-v1
+h018,gulf,store/returns#5,كم يوم ياخذ رجوع المبلغ للبطاقه بعد ما توصلكم الشنطه؟,verified,agent-blind-v1
+h019,gulf,store/shipping#2,لو طلبت اليوم لجده متى يوصل تقريبا؟,verified,agent-blind-v1
+h020,gulf,store/shipping#6,المفروض الطلب يوصل من زمان وما جا شي، وش حقوقي؟,verified,agent-blind-v1
+h021,egy,store/orders#2,انا عندي شركة ومسجلين في الضريبة، عايز الفاتورة تطلع باسم الشركة مش باسمي، اعمل ايه؟,verified,agent-blind-v1
+h022,egy,store/orders#6,انتو بتردوا لحد امتى بالليل على الواتس؟,verified,agent-blind-v1
+h023,egy,store/payments#4,اشتريت بتابي وعايز ارجع حاجة من الاوردر، الاقساط اللي فاضلة هتتعمل فيها ايه؟,verified,agent-blind-v1
+h024,egy,store/returns#2,ينفع ارجع برفان فتحته وجربته ومعجبنيش؟,verified,agent-blind-v1
+h025,egy,store/returns#6,السماعة اللي اشتريتها من 4 شهور باظت لوحدها، ليها ضمان؟,verified,agent-blind-v1
+h026,egy,store/shipping#3,لو طلبت حاجات ب 150 ريال هدفع شحن كام؟,verified,agent-blind-v1
+h027,egy,store/shipping#7,الطقم وصلي والطبق مكسور حتة حتتين، اعمل ايه؟,verified,agent-blind-v1
+h028,egy,store/orders#4,الاوردر مكتوب عليه جاري التجهيز، يعني ايه وبعدها ايه؟,verified,agent-blind-v1
+h029,egy,store/payments#2,ممكن اقسط على 4 مرات بتابي لو الطلب ب 80 ريال بس؟,verified,agent-blind-v1
+h030,egy,store/payments#6,هو السعر اللي ظاهر ده بالضريبة ولا هتزود عليه بعدين؟,verified,agent-blind-v1
+h031,egy,store/returns#4,لو رجعت حاجة عشان المقاس مش عاجبني بس، مين يدفع الشحن؟,verified,agent-blind-v1
+h032,egy,store/shipping#1,انا في الكويت، ممكن تبعتولي الاوردر هنا؟,verified,agent-blind-v1
+h033,egy,store/shipping#5,اتابع شحنتي ازاي؟ مجاليش اي tracking لحد دلوقتي,verified,agent-blind-v1
+h034,egy,store/orders#2,ايه المطلوب عشان تطلعولي فاتورة ضريبية لمؤسستي؟ الرقم الضريبي كام رقم؟,verified,agent-blind-v1
+h035,egy,store/orders#6,لو بعتلكم ايميل الساعة 2 بالليل هتردوا امتى؟,verified,agent-blind-v1
+h036,egy,store/payments#4,دفعت بتمارا ورجعت الحاجة، الفلوس هترجع فين؟,verified,agent-blind-v1
+h037,egy,store/returns#2,اشتريت gift card وفعلتها بالغلط، ينفع ترجعوا فلوسها؟,verified,agent-blind-v1
+h038,egy,store/returns#6,اللابتوب بيعلق وفيه عيب من المصنع، تصلحوه ولا تغيروه؟,verified,agent-blind-v1
+h039,egy,store/shipping#3,الشحن ببلاش امتى؟ عايز اوصل للمبلغ اللي يخليه مجاني,verified,agent-blind-v1
+h040,egy,store/shipping#7,الكرتونة جت مفعوصة والجهاز جواها مشروخ، لسه مستلمها امبارح,verified,agent-blind-v1
+h041,msa,store/orders#3,لاحظت خطأ في الرقم الضريبي الوارد في فاتورتي، فهل يمكن تصحيحه بعد صدورها؟,verified,agent-blind-v1
+h042,msa,store/payments#1,ما طرق السداد المتاحة لديكم عند إتمام الشراء؟,verified,agent-blind-v1
+h043,msa,store/payments#5,تعذر إتمام السداد بسبب انقطاع الاتصال، فكم من الوقت يظل طلبي قائما؟,verified,agent-blind-v1
+h044,msa,store/returns#3,استلمت قميصا بلون لا يناسبني، فهل يمكنني تبديله بلون آخر؟ وهل يترتب على ذلك تكلفة؟,verified,agent-blind-v1
+h045,msa,store/returns#7,أرغب في العدول عن شرائي قبل أن يغادر المستودع، فهل يمكنني استعادة ما دفعته كاملا؟,verified,agent-blind-v1
+h046,msa,store/shipping#4,هل يتاح السداد نقدا عند التسليم لطلب قيمته 2000 ريال؟,verified,agent-blind-v1
+h047,msa,store/orders#1,هل ترسلون إيصالا ضريبيا بعد الشراء، وأين يمكنني الاطلاع عليه؟,verified,agent-blind-v1
+h048,msa,store/orders#5,هل بإمكاني إضافة منتج أو حذف آخر من طلبي بعد تأكيده؟,verified,agent-blind-v1
+h049,msa,store/payments#3,ما الحد الأقصى لقيمة الطلب الذي يمكن تقسيطه عبر تمارا؟,verified,agent-blind-v1
+h050,msa,store/returns#1,ما المهلة المسموح بها لإعادة سلعة لم أستعملها؟,verified,agent-blind-v1
+h051,msa,store/returns#5,سددت عند الاستلام ثم أعدت المنتج، فكيف سيعاد إلي المبلغ ومتى؟,verified,agent-blind-v1
+h052,msa,store/shipping#2,أقيم في الدمام، ما المدة المتوقعة لوصول الشحنة بعد تأكيد الطلب؟,verified,agent-blind-v1
+h053,msa,store/shipping#6,تجاوز طلبي موعد وصوله المحدد بأربعة أيام عمل، فهل يحق لي إلغاؤه؟,verified,agent-blind-v1
+h054,msa,store/orders#3,أحتاج إلى تغيير اسم المشتري في الفاتورة، فما الإجراء وما المدة المتاحة لذلك؟,verified,agent-blind-v1
+h055,msa,store/payments#1,هل تقبلون الدفع عبر Apple Pay أو بطاقات مدى؟,verified,agent-blind-v1
+h056,msa,store/payments#5,رفضت البطاقة عملية الدفع، فهل سيلغى طلبي فورا؟,verified,agent-blind-v1
+h057,msa,store/returns#3,هل يمكنني تبديل حذاء بمقاس آخر أكثر من مرة دون رسوم؟,verified,agent-blind-v1
+h058,msa,store/returns#7,ما شروط إلغاء الطلب مع استرداد المبلغ بالكامل؟,verified,agent-blind-v1
+h059,msa,store/shipping#4,كم تبلغ الرسوم الإضافية عند اختيار الدفع للمندوب؟,verified,agent-blind-v1
+h060,msa,store/orders#1,لم تصلني الفاتورة عبر البريد، فهل توجد طريقة أخرى للحصول عليها؟,verified,agent-blind-v1

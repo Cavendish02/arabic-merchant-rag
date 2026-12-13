@@ -1,0 +1,7 @@
+[
+  {"order_id": "WA-1001", "phone_last4": "4821", "status": "تم الشحن", "city": "الرياض", "created_at": "2026-12-08", "total_sar": 349.0, "payment": "مدى", "tracking": "SMSA-77120931"},
+  {"order_id": "WA-1002", "phone_last4": "1937", "status": "جاري التجهيز", "city": "جدة", "created_at": "2026-12-10", "total_sar": 120.0, "payment": "الدفع عند الاستلام", "tracking": null},
+  {"order_id": "WA-1003", "phone_last4": "5502", "status": "تم التوصيل", "city": "أبها", "created_at": "2026-12-01", "total_sar": 1890.0, "payment": "تابي", "tracking": "ARX-55120098"},
+  {"order_id": "WA-1004", "phone_last4": "0715", "status": "قيد المراجعة", "city": "الدمام", "created_at": "2026-12-11", "total_sar": 75.5, "payment": "Apple Pay", "tracking": null},
+  {"order_id": "WA-1005", "phone_last4": "3348", "status": "ملغي", "city": "المدينة المنورة", "created_at": "2026-12-05", "total_sar": 260.0, "payment": "تمارا", "tracking": null}
+]

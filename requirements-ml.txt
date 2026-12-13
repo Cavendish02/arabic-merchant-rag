@@ -1,0 +1,4 @@
+# Dense / hybrid retrieval (optional; CI runs BM25 only).
+# Pinned to a stack that works with torch 2.5 on CPU.
+sentence-transformers==3.3.1
+transformers==4.46.3

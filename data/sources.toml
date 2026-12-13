@@ -1,0 +1,37 @@
+# Public Saudi regulation sources. Texts are NOT committed (third-party content).
+# scripts/download_sources.py fetches them into data/raw/ (gitignored).
+#
+# `url` is empty until the official link has been opened and checked by hand.
+# Fill it only from the publisher's own site, then set `verified = true`.
+
+[[source]]
+id = "ecommerce_law"
+title_ar = "نظام التجارة الإلكترونية"
+publisher = "هيئة الخبراء بمجلس الوزراء / وزارة التجارة"
+official_site = "laws.boe.gov.sa"
+url = ""
+verified = false
+
+[[source]]
+id = "ecommerce_law_regulation"
+title_ar = "اللائحة التنفيذية لنظام التجارة الإلكترونية"
+publisher = "وزارة التجارة"
+official_site = "mc.gov.sa"
+url = ""
+verified = false
+
+[[source]]
+id = "zatca_einvoicing"
+title_ar = "لائحة الفوترة الإلكترونية والضوابط والمتطلبات"
+publisher = "هيئة الزكاة والضريبة والجمارك"
+official_site = "zatca.gov.sa"
+url = ""
+verified = false
+
+[[source]]
+id = "vat_regulation"
+title_ar = "اللائحة التنفيذية لنظام ضريبة القيمة المضافة (متطلبات الفاتورة)"
+publisher = "هيئة الزكاة والضريبة والجمارك"
+official_site = "zatca.gov.sa"
+url = ""
+verified = false

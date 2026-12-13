@@ -1,0 +1,4 @@
+{
+  "_note": "BM25 baseline measured 2026-12-11: recall@5 = 0.786 on 42 verified questions. Gate sits a little below so noise does not fail CI; raise it with every measured improvement.",
+  "min_recall@5": 0.75
+}

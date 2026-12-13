@@ -1,0 +1,41 @@
+{
+  "generator": "groq:openai/gpt-oss-120b",
+  "retriever": "hybrid-rrf(bm25 + Omartificial-Intelligence-Space/GATE-AraBert-v1)",
+  "k": 3,
+  "golden": "heldout_v1.csv",
+  "overall": {
+    "n": 60,
+    "retrieval_hit@k": 0.85,
+    "correct_citation": 0.833,
+    "refusal_rate": 0.117,
+    "hallucinated_citation_rate": 0.0
+  },
+  "by_dialect": {
+    "egy": {
+      "n": 20,
+      "retrieval_hit@k": 0.8,
+      "correct_citation": 0.8,
+      "refusal_rate": 0.15,
+      "hallucinated_citation_rate": 0.0
+    },
+    "gulf": {
+      "n": 20,
+      "retrieval_hit@k": 0.85,
+      "correct_citation": 0.8,
+      "refusal_rate": 0.15,
+      "hallucinated_citation_rate": 0.0
+    },
+    "msa": {
+      "n": 20,
+      "retrieval_hit@k": 0.9,
+      "correct_citation": 0.9,
+      "refusal_rate": 0.05,
+      "hallucinated_citation_rate": 0.0
+    }
+  },
+  "latency_ms_p50": 795.2,
+  "latency_ms_p95": 2401.3,
+  "avg_prompt_tokens": 420,
+  "avg_output_tokens": 70,
+  "cost_per_answer_usd": 0.0
+}

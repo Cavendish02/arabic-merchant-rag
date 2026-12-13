@@ -1,0 +1,33 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      RETRIEVER: bm25          # hybrid needs requirements-ml.txt in the image
+      OLLAMA_BASE_URL: http://ollama:11434
+      OLLAMA_MODEL: qwen2.5:3b
+    env_file:
+      - path: .env
+        required: false
+
+  web:
+    build:
+      context: ./web
+      args:
+        API_URL: http://api:8000
+    ports:
+      - "3000:3000"
+    depends_on:
+      - api
+
+  # Optional: answer generation for /ask. Start with: docker compose --profile llm up
+  # then: docker compose exec ollama ollama pull qwen2.5:3b
+  ollama:
+    image: ollama/ollama
+    profiles: ["llm"]
+    volumes:
+      - ollama:/root/.ollama
+
+volumes:
+  ollama:
