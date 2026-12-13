@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  pull-requests: write
 
 jobs:
   test-and-eval:
@@ -25,7 +26,15 @@ jobs:
       - name: Retrieval eval gate, in-sample set (fails if recall@5 drops)
         run: |
           mkdir -p evals/results
-          python -m evals.retrieval_eval --gate --out evals/results/retrieval.json
+          python -m evals.retrieval_eval --gate --out evals/results/retrieval.json --predictions evals/results/predictions.jsonl
+      - name: Eval gate vs committed baseline (overall + per dialect, comments on the PR)
+        uses: Cavendish02/arabic-eval-gate@v1
+        with:
+          predictions: evals/results/predictions.jsonl
+          metrics: recall@5,mrr
+          baseline: evals/gate-baseline.json
+          thresholds: recall@5>=0.75
+          title: Retrieval eval (in-sample golden set)
       - name: Retrieval eval, held-out set (reported, not gated)
         run: python -m evals.retrieval_eval --golden evals/golden/heldout_v1.csv --out evals/results/retrieval-heldout.json
       - uses: actions/upload-artifact@v4

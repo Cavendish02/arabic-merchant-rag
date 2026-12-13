@@ -92,12 +92,13 @@ def evaluate(k: int = 5, stem: bool = True, kind: str = "bm25", model: str | Non
     if not items:
         raise SystemExit(f"no verified questions in {golden}")
     by_dialect: dict[str, list[tuple[int, float]]] = defaultdict(list)
-    latencies, misses = [], []
+    latencies, misses, preds = [], [], []
     for q in items:
         t0 = time.perf_counter()
         ids = [h.chunk.id for h in retriever.search(q["question"], k=10)]
         latencies.append((time.perf_counter() - t0) * 1000)
         r = hit(q["gold"], ids)
+        preds.append({"id": q["id"], "slices": {"dialect": q["dialect"]}, "gold_ids": q["gold"], "retrieved": ids})
         found = int(r is not None and r <= k)
         by_dialect[q["dialect"]].append((found, 1 / r if r else 0.0))
         if not found:
@@ -115,6 +116,7 @@ def evaluate(k: int = 5, stem: bool = True, kind: str = "bm25", model: str | Non
         "by_dialect": {d: agg(rows) for d, rows in sorted(by_dialect.items())},
         "latency_ms_p50": round(statistics.median(latencies), 3),
         "misses": misses,
+        "_predictions": preds,
     }
 
 
@@ -128,9 +130,14 @@ def main() -> int:
     ap.add_argument("--reranker", default="NAMAA-Space/GATE-Reranker-V1")
     ap.add_argument("--rewrite", action="store_true", help="dialect->MSA query expansion")
     ap.add_argument("--golden", type=Path, default=GOLDEN, help=".jsonl or .csv question file")
+    ap.add_argument("--predictions", type=Path, help="write per-question JSONL for arabic-eval-gate")
     args = ap.parse_args()
     report = evaluate(stem=not args.no_stem, kind=args.retriever, model=args.model,
                       reranker=args.reranker, rewrite=args.rewrite, golden=args.golden)
+    preds = report.pop("_predictions")
+    if args.predictions:
+        args.predictions.write_text("".join(json.dumps(p, ensure_ascii=False) + "\n" for p in preds),
+                                    encoding="utf-8")
     text = json.dumps(report, ensure_ascii=False, indent=2)
     sys.stdout.buffer.write((text + "\n").encode("utf-8"))
     if args.out:
