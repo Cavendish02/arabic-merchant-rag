@@ -1,0 +1,25 @@
+{
+  "n": 42,
+  "overall": {
+    "n": 42,
+    "recall@5": 0.7857,
+    "mrr": 0.6616
+  },
+  "slices": {
+    "dialect=egy": {
+      "n": 14,
+      "recall@5": 0.6429,
+      "mrr": 0.4702
+    },
+    "dialect=gulf": {
+      "n": 14,
+      "recall@5": 0.7857,
+      "mrr": 0.7066
+    },
+    "dialect=msa": {
+      "n": 14,
+      "recall@5": 0.9286,
+      "mrr": 0.8078
+    }
+  }
+}
